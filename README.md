@@ -1,4 +1,4 @@
-# minimalist-spa-template
+# Center Stage
 
 A complete single-page application (SPA) skeletal template built with modern web technologies.
 
